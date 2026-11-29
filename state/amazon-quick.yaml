@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-11-27T21:11:25.546Z
-lastEtag: sha256:90e6b9a1fed404d97f7ebd3b0eafc424795260f8a1c4a2a2e414d63140f37593
+lastFetchedAt: 2026-11-29T21:11:04.887Z
+lastEtag: sha256:5bbc287648e5acc751139a1d80e96ae0dc5c9d0c179c984735e1537cb6b60d7c
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -22751,3 +22751,6 @@ lastSeenIds:
   - aws-compute-optimizer-automation-rules-n-d628d967
   - aws-devops-agent-achieves-fedramp-class-03660a0d
   - aws-private-ca-now-supports-x-509-iam-co-50f40699
+  - amazon-timestream-for-influxdb-3-now-sup-7bf1f62e
+  - amazon-cloudwatch-announces-basic-opente-495a0602
+  - amazon-opensearch-service-optimised-engi-d9ce5822
