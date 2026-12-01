@@ -1,0 +1,41 @@
+id: aws-agent-registry-now-includes-fleet-vi-b46931a2
+sourceId: amazon-quick
+title: AWS Agent Registry now includes fleet view for centralized agent governance
+url: https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/
+publishedAt: 2026-12-01T16:00:00.000Z
+fetchedAt: 2026-12-01T21:10:27.900Z
+summary: |-
+  <p>AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarantine and discovery policies. Registry already finds agents automatically on AgentCore runtime, as well as AgentCore gateway. Fleet view adds agents on Amazon Quick, Amazon EKS and AWS DevOps Agent. To declare an EKS agent, teams add a reserved label to its deployment. Through an integration with AWS Continuum, Registry can also show shadow agents on Amazon EKS, which are workloads that act like agents but were never registered (preview). Each agent’s record also shows the workload identity it runs with, from AWS IAM Workload Identity (preview); Registry also shows each agent’s cost and usage across (preview).&nbsp;</p>
+  <p>Administrators can also manage the whole agent fleet from the same view. They can add their organization’s own risk data to each agent’s record and use it in approval workflows to decide which agents move to production. They can quarantine a misbehaving AgentCore Runtime agent with one click or an API call, which ends its running sessions and blocks new ones until the agent is reinstated. Discovery policies let them control which teams can find which agents.</p>
+  <p>Fleet view is generally available in all <a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html">AWS Regions</a> where AWS Agent Registry is available. To learn more, see the <a href="https://docs.aws.amazon.com/agent-registry/">AWS Agent Registry documentation</a> and <a href="https://docs.aws.amazon.com/bedrock-agentcore/">AgentCore documentation</a>. To learn about pricing, visit <a href="https://aws.amazon.com/bedrock/agentcore/pricing/">AgentCore pricing</a>.</p>
+raw:
+  id: whats-new-v2#5833ce77-4684-4a0b-b022-3a69820ee8d9-1
+  locale: en_US
+  directoryId: whats-new-v2
+  name: 5833ce77-4684-4a0b-b022-3a69820ee8d9-1
+  dateCreated: 2026-11-25T23:20:03+0000
+  dateUpdated: 2026-12-01T16:57:34+0000
+  additionalFields:
+    nofollow: "0"
+    noindex: "0"
+    nosnippet: "0"
+    postBody: |
+      <p>AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarantine and discovery policies. Registry already finds agents automatically on AgentCore runtime, as well as AgentCore gateway. Fleet view adds agents on Amazon Quick, Amazon EKS and AWS DevOps Agent. To declare an EKS agent, teams add a reserved label to its deployment. Through an integration with AWS Continuum, Registry can also show shadow agents on Amazon EKS, which are workloads that act like agents but were never registered (preview). Each agent’s record also shows the workload identity it runs with, from AWS IAM Workload Identity (preview); Registry also shows each agent’s cost and usage across (preview).&nbsp;</p>
+      <p>Administrators can also manage the whole agent fleet from the same view. They can add their organization’s own risk data to each agent’s record and use it in approval workflows to decide which agents move to production. They can quarantine a misbehaving AgentCore Runtime agent with one click or an API call, which ends its running sessions and blocks new ones until the agent is reinstated. Discovery policies let them control which teams can find which agents.</p>
+      <p>Fleet view is generally available in all <a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html">AWS Regions</a> where AWS Agent Registry is available. To learn more, see the <a href="https://docs.aws.amazon.com/agent-registry/">AWS Agent Registry documentation</a> and <a href="https://docs.aws.amazon.com/bedrock-agentcore/">AgentCore documentation</a>. To learn about pricing, visit <a href="https://aws.amazon.com/bedrock/agentcore/pricing/">AgentCore pricing</a>.</p>
+    headlineUrl: /about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/
+    postDateTime: 2026-12-01T16:00:00Z
+    headline: AWS Agent Registry now includes fleet view for centralized agent governance
+matchedKeywords:
+  - Amazon Quick
+matchedFields:
+  - summary
+status: triaged_unsure
+injectionFlags: []
+triage:
+  decision: unsure
+  confidence: 0
+  reason: agent CLI failure
+  agent: gemini-cli
+  triagedAt: 2026-12-01T21:10:35.340Z
+  feedback: []
