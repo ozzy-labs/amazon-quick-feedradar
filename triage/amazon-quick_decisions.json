@@ -1,0 +1,13 @@
+{
+  "agent": "claude-code",
+  "sourceId": "amazon-quick",
+  "decisions": [
+    {
+      "id": "aws-agent-registry-now-includes-fleet-vi-b46931a2",
+      "decision": "digest",
+      "confidence": 0.75,
+      "reason": "AWS Agent Registry fleet view の GA。Amazon Quick は governance 対象の一つとして integration される位置付けで、Quick 単体の新機能ではないため integrations group に集約。",
+      "group": "integrations"
+    }
+  ]
+}
