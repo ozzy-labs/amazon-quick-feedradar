@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-11-27T21:11:25.546Z
-lastEtag: sha256:90e6b9a1fed404d97f7ebd3b0eafc424795260f8a1c4a2a2e414d63140f37593
+lastFetchedAt: 2026-12-02T21:11:16.201Z
+lastEtag: sha256:c3dd8b8795517dd4ef4399afa61993f910198312a27cb9e6186f7de0632a04d4
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -22751,3 +22751,112 @@ lastSeenIds:
   - aws-compute-optimizer-automation-rules-n-d628d967
   - aws-devops-agent-achieves-fedramp-class-03660a0d
   - aws-private-ca-now-supports-x-509-iam-co-50f40699
+  - aws-agent-registry-now-includes-fleet-vi-b46931a2
+  - aws-ops-agent-code-change-risk-analysis-42b77471
+  - announcing-database-branching-for-amazon-0540a40f
+  - simplify-your-network-operations-with-aw-233303bd
+  - aws-ops-agent-for-finops-preview-formerl-a9f1c4ff
+  - announcing-database-cluster-groups-for-a-fef3f21a
+  - aws-ops-agent-adds-expertise-for-network-90228952
+  - aws-ops-agent-adds-constellations-for-cr-d25c644c
+  - aws-ops-agent-integrates-with-well-archi-10d93684
+  - aws-ops-agent-adds-directed-mitigation-p-9250c086
+  - announcing-data-groups-to-simplify-multi-9228d9ad
+  - aurora-postgresql-now-supports-integrati-90a81868
+  - aws-ai-factories-now-bring-anthropic-and-72aeb4d1
+  - amazon-bedrock-agentcore-harness-now-sup-ee9151b0
+  - announcing-aws-assurance-an-ai-powered-c-900ec122
+  - introducing-aws-continuum-for-software-s-1005e8c4
+  - claude-managed-agents-for-amazon-bedrock-2a596bed
+  - amazon-bedrock-agentcore-adds-cost-visib-67c5d4ce
+  - amazon-ergo-open-weight-foundation-model-3cae4c07
+  - amazon-bedrock-agentcore-runtime-now-sup-00604de1
+  - daybreak-red-gpt-6-cyber-and-daybreak-bl-7a0f69fe
+  - amazon-bedrock-agentcore-now-brings-thir-fd6e3efb
+  - service-affiliated-operating-mode-is-now-761b818f
+  - amazon-athena-powered-by-duckdb-now-avai-1ca70bd2
+  - amazon-redshift-serverless-now-lets-you-d2a4947a
+  - amazon-redshift-extension-for-duckdb-bri-5efbb2b6
+  - aws-announces-ai-cost-governance-in-aws-cc4626c7
+  - introducing-aws-continuum-for-agents-gat-0d7db476
+  - introducing-high-frequency-graviton5-bas-580b6afc
+  - aws-quick-now-consumes-agent-context-fro-959301c1
+  - aws-continuum-for-code-vulnerabilities-n-6b8ef818
+  - aws-greenlight-preview-c57bfaa2
+  - aws-context-is-now-generally-available-17c3b451
+  - amazon-bedrock-gateway-and-smart-routing-7c80316d
+  - amazon-eks-announces-support-for-agent-a-40462eac
+  - introducing-aws-continuum-web-app-gated-cf7928ce
+  - amazon-ec2-m6-and-amazon-ec2-m5-pro-mac-65b60ae5
+  - amazon-ec2-p7-verarubin-ultraservers-and-9e221faf
+  - aws-identity-and-access-management-iam-a-b0d1cd58
+  - amazon-cloudwatch-omni-now-includes-agen-e5ccd44b
+  - introducing-storage-optimized-amazon-ec2-b7d9ee36
+  - aws-announces-preview-of-aws-credential-0f85aaee
+  - aws-continuum-for-penetration-testing-co-26827dde
+  - introducing-aws-continuum-for-threats-ga-cbb437a4
+  - amazon-ec2-c9gn-instances-powered-by-aws-d95fc33d
+  - introducing-memory-optimized-amazon-ec2-24e495a2
+  - aws-interconnect-last-mile-is-now-genera-db9c39d6
+  - amazon-ebs-announces-adaptive-volumes-th-d0ff8977
+  - amazon-ebs-now-supports-multi-availabili-8eed12ab
+  - aws-elastic-disaster-recovery-now-suppor-89a2d17e
+  - reintroducing-aws-amplify-for-web-apps-t-9fb40dd2
+  - aws-transform-now-supports-ebs-adaptive-07e033b7
+  - amazon-ebs-adds-trim-support-for-all-vol-7f6b02b7
+  - aws-cloudformation-and-cdk-expand-aws-ma-f8a95e9d
+  - aws-quick-now-catches-what-changes-in-yo-cf16df13
+  - new-features-for-aws-quick-include-kiro-0c9832ae
+  - find-buy-and-pull-premium-container-cont-9ad45f5b
+  - aws-glue-data-catalog-now-supports-built-30045e48
+  - aws-certificate-manager-announces-essent-2885cac3
+  - aws-glue-now-offers-aws-graviton-based-w-3f10d21e
+  - aws-glue-6-1-delivers-up-to-40-lower-cos-b2475861
+  - amazon-opensearch-service-now-supports-t-cd28884f
+  - amazon-s3-files-now-supports-mounting-fr-7f281e75
+  - amazon-sagemaker-ai-announces-sagemaker-b495f838
+  - aws-glue-data-catalog-adds-snowflake-and-e30df09b
+  - aws-glue-data-catalog-now-supports-autom-5da3985f
+  - aws-simplifies-trusted-identity-propagat-daa00b33
+  - amazon-connect-customer-now-attributes-e-2304c1e4
+  - aws-publishes-an-open-source-terraform-p-783182c2
+  - aws-quick-now-includes-quick-docs-previe-798de3fa
+  - amazon-s3-now-supports-setting-s3-intell-27964480
+  - amazon-bedrock-guardrails-announces-stat-a556ba05
+  - amazon-s3-metadata-removes-the-monthly-f-d94e0766
+  - agentcore-payments-introduces-agentic-co-88448d4b
+  - amazon-connect-customer-helps-agents-res-085096fc
+  - simplified-external-tool-integration-for-eafe1397
+  - amazon-s3-tables-now-support-writing-row-8929bafb
+  - amazon-s3-now-supports-reading-parts-of-e34f730d
+  - amazon-s3-storage-lens-now-supports-metr-cce6c7da
+  - announcing-amazon-ec2-m9i-instances-prev-37731ac8
+  - amazon-bedrock-agentcore-runtime-adds-x8-ff8c72f9
+  - amazon-emr-introduces-system-tables-for-df75acde
+  - aws-announces-gated-preview-of-amazon-ec-7bfd319e
+  - announcing-new-amazon-ec2-compute-optimi-4380622a
+  - amazon-virtual-private-cloud-amazon-vpc-64ff27b2
+  - amazon-workspaces-now-lets-people-and-ai-17af0840
+  - aws-announces-the-public-preview-of-aws-3b034f70
+  - aws-backup-now-protects-on-premises-and-3bc31680
+  - amazon-cloudwatch-now-supports-profiles-b3ed7251
+  - aws-systems-manager-cloud-extensions-is-b6920d6a
+  - aws-announces-the-multicloud-placement-a-9dfc31fb
+  - amazon-connect-customer-profiles-announc-200b602e
+  - aws-expands-system-tables-to-20-aws-serv-0fd279ef
+  - amazon-sagemaker-unified-studio-introduc-4be33e0c
+  - amazon-connect-customer-now-supports-emb-194031b3
+  - amazon-connect-customer-now-enables-you-5f6798e8
+  - amazon-connect-customer-agent-workspace-3e496345
+  - amazon-connect-customer-now-offers-an-ai-573beb62
+  - chatting-with-your-data-in-amazon-connec-602d4fea
+  - aws-transform-for-mainframe-introduces-a-eb9fffa7
+  - observations-in-amazon-cloudwatch-for-pr-103a4fcb
+  - announcing-amazon-ec2-high-memory-u8inh-eb2c4fd8
+  - aws-announces-payments-manager-37a84b24
+  - amazon-sagemaker-ai-now-supports-automat-6eed5a44
+  - aws-quick-now-includes-specialized-plugi-6b79848d
+  - aws-introduces-forward-deployed-engineer-31dfb155
+  - amazon-timestream-for-influxdb-3-now-sup-7bf1f62e
+  - amazon-cloudwatch-announces-basic-opente-495a0602
+  - amazon-opensearch-service-optimised-engi-d9ce5822
