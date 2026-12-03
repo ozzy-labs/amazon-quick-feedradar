@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-02T21:11:16.201Z
-lastEtag: sha256:c3dd8b8795517dd4ef4399afa61993f910198312a27cb9e6186f7de0632a04d4
+lastFetchedAt: 2026-12-03T21:10:48.997Z
+lastEtag: sha256:b1c3def0c503a0d1944913f8c0726a329fcc369e0416d3f239001b7cc9bedfed
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -22860,3 +22860,5 @@ lastSeenIds:
   - amazon-timestream-for-influxdb-3-now-sup-7bf1f62e
   - amazon-cloudwatch-announces-basic-opente-495a0602
   - amazon-opensearch-service-optimised-engi-d9ce5822
+  - aws-cloud-wan-now-supports-policy-dry-ru-233303bd
+  - amazon-ses-introduces-global-shared-deli-52dd02c4
