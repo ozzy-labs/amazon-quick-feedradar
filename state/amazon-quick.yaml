@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-03T21:10:48.997Z
-lastEtag: sha256:b1c3def0c503a0d1944913f8c0726a329fcc369e0416d3f239001b7cc9bedfed
+lastFetchedAt: 2026-12-06T21:10:27.419Z
+lastEtag: sha256:eec29155cb7f36b1323b54fd463186746066531224c22c2d4946be1fe16151b6
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -22862,3 +22862,7 @@ lastSeenIds:
   - amazon-opensearch-service-optimised-engi-d9ce5822
   - aws-cloud-wan-now-supports-policy-dry-ru-233303bd
   - amazon-ses-introduces-global-shared-deli-52dd02c4
+  - aws-interconnect-last-mile-is-now-genera-d3264455
+  - glm-5-4-by-z-ai-is-now-generally-availab-b941658b
+  - simplify-your-network-operations-with-aw-46bc9e72
+  - aws-codedeploy-agent-now-supports-macos-8a2a9054
