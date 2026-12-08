@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-03T21:10:48.997Z
-lastEtag: sha256:b1c3def0c503a0d1944913f8c0726a329fcc369e0416d3f239001b7cc9bedfed
+lastFetchedAt: 2026-12-08T21:10:46.155Z
+lastEtag: sha256:c11c4dcf3f999f57143a5abea05960b74837f3b1781e16fd87643dad1503a33b
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -22862,3 +22862,29 @@ lastSeenIds:
   - amazon-opensearch-service-optimised-engi-d9ce5822
   - aws-cloud-wan-now-supports-policy-dry-ru-233303bd
   - amazon-ses-introduces-global-shared-deli-52dd02c4
+  - amazon-connect-customer-supports-informa-6400ff4f
+  - amazon-rds-for-mysql-announces-amazon-rd-8a552f75
+  - amazon-aurora-now-supports-postgresql-19-dd761da4
+  - aws-organizations-introduces-one-time-pa-e26007d6
+  - aws-security-token-service-aws-sts-now-s-7ac1e384
+  - amazon-s3-tables-now-support-cloudwatch-31525cb2
+  - aws-healthomics-now-supports-flexible-ac-58fdf514
+  - amazon-msk-express-brokers-now-support-a-ddd41d34
+  - aws-direct-connect-announces-new-locatio-7396fbfe
+  - aws-quick-introduces-usage-datasets-for-7ab16784
+  - aws-healthomics-now-supports-up-to-60k-r-68d23b14
+  - aws-healthomics-now-supports-runtime-nex-424880f8
+  - aws-healthomics-introduces-custom-s3-pre-8485b045
+  - introducing-the-new-amazon-bedrock-conso-64e55520
+  - web-search-on-amazon-bedrock-now-availab-fc96f119
+  - durability-for-amazon-elasticache-for-va-0cb8acad
+  - amazon-connect-customer-now-supports-mul-d74b446b
+  - aws-free-tier-adds-new-ways-to-earn-cred-34a1942b
+  - amazon-connect-customer-provides-real-ti-e8f82b47
+  - claude-sonnet-5-5-on-amazon-bedrock-cros-32d6b8e1
+  - aws-iot-core-now-supports-custom-domain-33c88afe
+  - amazon-ec2-high-memory-u7i-instances-now-024cac58
+  - aws-interconnect-last-mile-is-now-genera-d3264455
+  - glm-5-4-by-z-ai-is-now-generally-availab-b941658b
+  - simplify-your-network-operations-with-aw-46bc9e72
+  - aws-codedeploy-agent-now-supports-macos-8a2a9054
