@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-09T21:10:45.451Z
-lastEtag: sha256:68fc6d38fe7ecca48c09a35721da237f9832eee9dfe11083f3233ac4dc9b2b71
+lastFetchedAt: 2026-12-10T21:10:34.448Z
+lastEtag: sha256:5c93009731e05f99b64bcc3f0dce1d4c6aa13bcee7e93229788198f39a2a3582
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -22898,3 +22898,12 @@ lastSeenIds:
   - glm-5-4-by-z-ai-is-now-generally-availab-b941658b
   - simplify-your-network-operations-with-aw-46bc9e72
   - aws-codedeploy-agent-now-supports-macos-8a2a9054
+  - aws-quick-is-now-available-in-the-south-dcd83d04
+  - aws-quick-is-now-available-in-the-asia-p-753b7cdd
+  - aws-quick-is-now-available-in-the-europe-9f1b6add
+  - amazon-neptune-announces-neptunememory-o-a215cc5b
+  - aws-marketplace-now-supports-tax-collect-b081463b
+  - route-53-resolver-endpoints-is-now-avail-d0810372
+  - aws-workload-credentials-provider-now-su-c0b23025
+  - amazon-rds-for-sql-server-supports-byom-cc47eb95
+  - amazon-eks-cluster-insights-now-provides-931d7de9
