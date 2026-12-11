@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-10T21:10:34.448Z
-lastEtag: sha256:5c93009731e05f99b64bcc3f0dce1d4c6aa13bcee7e93229788198f39a2a3582
+lastFetchedAt: 2026-12-11T21:10:25.071Z
+lastEtag: sha256:cad52da40ade299b908007a69b3c85e1fdc51e339ba05feafeb5f7f4f0e90eae
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -22907,3 +22907,15 @@ lastSeenIds:
   - aws-workload-credentials-provider-now-su-c0b23025
   - amazon-rds-for-sql-server-supports-byom-cc47eb95
   - amazon-eks-cluster-insights-now-provides-931d7de9
+  - amazon-aurora-dsql-now-supports-aws-clou-1d3196d9
+  - amazon-rds-for-sql-server-and-oracle-now-fd1a7392
+  - amazon-s3-vectors-now-supports-server-ac-2691c87b
+  - aws-network-load-balancer-now-supports-q-d020d52d
+  - aws-sign-in-now-supports-interface-vpc-e-2152e6e4
+  - amazon-opensearch-service-supports-intel-ebc99806
+  - aws-advanced-rust-driver-wrapper-is-gene-73d5441d
+  - amazon-ses-introduces-autonomous-replies-639b65ca
+  - amazon-aurora-dsql-now-supports-point-in-44e0cde7
+  - aws-healthomics-now-supports-g7-and-g7e-1f6ccc3e
+  - amazon-cloudfront-vpc-origins-now-suppor-4c1da94e
+  - aws-cloudformation-now-supports-organiza-f5293a61
