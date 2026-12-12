@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-11T21:10:25.071Z
-lastEtag: sha256:cad52da40ade299b908007a69b3c85e1fdc51e339ba05feafeb5f7f4f0e90eae
+lastFetchedAt: 2026-12-12T21:10:27.077Z
+lastEtag: sha256:2543c4c838ce1e2d8b69cc7f361c0736d4be49d10bb29d2a32e3b5429fad82fa
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -22919,3 +22919,6 @@ lastSeenIds:
   - aws-healthomics-now-supports-g7-and-g7e-1f6ccc3e
   - amazon-cloudfront-vpc-origins-now-suppor-4c1da94e
   - aws-cloudformation-now-supports-organiza-f5293a61
+  - openai-gpt-6-3-astra-is-generally-availa-2a97aa41
+  - aws-iam-extends-the-no-cost-unused-acces-1a71ed51
+  - amazon-location-service-increases-defaul-957482e8
