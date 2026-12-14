@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-13T21:10:39.504Z
-lastEtag: sha256:a3df0581eba870c792f3f96bdfe81e2bb946d16fb7a494f10b17e0f735aa1388
+lastFetchedAt: 2026-12-14T21:10:36.548Z
+lastEtag: sha256:63f2ede19b6748e7f6da5fa9b27d42c09fb9b53ef264127ef08b3bf4e7def341
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -22922,3 +22922,7 @@ lastSeenIds:
   - openai-gpt-6-3-astra-is-generally-availa-2a97aa41
   - aws-iam-extends-the-no-cost-unused-acces-1a71ed51
   - amazon-location-service-increases-defaul-957482e8
+  - aws-announces-general-availability-of-po-156ba195
+  - amazon-dynamodb-global-tables-with-multi-4d8317dc
+  - aws-codebuild-now-supports-lambda-microv-4e27200f
+  - the-aws-assistant-now-provides-general-g-fb3822bb
