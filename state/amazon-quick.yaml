@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-14T21:10:36.548Z
-lastEtag: sha256:63f2ede19b6748e7f6da5fa9b27d42c09fb9b53ef264127ef08b3bf4e7def341
+lastFetchedAt: 2026-12-15T21:10:36.790Z
+lastEtag: sha256:aeabd2389cd359261f283b3f5b33e2c4a5cf5171038b5fb45794f2fc296af96a
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -22926,3 +22926,26 @@ lastSeenIds:
   - amazon-dynamodb-global-tables-with-multi-4d8317dc
   - aws-codebuild-now-supports-lambda-microv-4e27200f
   - the-aws-assistant-now-provides-general-g-fb3822bb
+  - aws-private-ca-now-supports-synchronous-8f6fd06b
+  - amazon-connect-customer-now-provides-api-b79345d1
+  - amazon-connect-customer-now-provides-an-50b6af61
+  - aws-deadline-cloud-now-supports-multi-re-a7652426
+  - aws-cost-categories-now-supports-amazon-36e0b05d
+  - aws-marketplace-now-supports-seller-tax-d8b5d65f
+  - amazon-bedrock-now-supports-claude-haiku-c7900ca8
+  - aws-service-availability-updates-d0bebd73
+  - amazon-opensearch-service-multi-region-f-39dc2279
+  - amazon-managed-service-for-apache-flink-2e5184d1
+  - amazon-eks-now-publishes-cluster-lifecyc-1c2aee90
+  - aws-billing-and-cost-management-now-deli-c4e398a3
+  - amazon-cognito-launches-version-10-of-th-35f060b3
+  - aws-network-firewall-now-detects-agentic-8ceb48c7
+  - amazon-msk-express-brokers-including-dat-233fa8ed
+  - amazon-bedrock-adds-claude-sonnet-5-5-an-52f40531
+  - aws-network-firewall-adds-logical-operat-4f638f9e
+  - aws-quick-expands-generate-analysis-to-e-6b02d52a
+  - amazon-s3-express-one-zone-is-now-availa-79dda58e
+  - amazon-aurora-dsql-now-supports-multi-re-7058a6e5
+  - aws-quick-adds-bi-migration-skill-for-ta-8f07c453
+  - aws-resilience-hub-adds-three-new-capabi-7d233ff2
+  - aws-marketplace-launches-buyer-eligibili-b453bace
