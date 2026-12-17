@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-16T21:10:38.474Z
-lastEtag: sha256:65ec335fb3c40fbefe81cf003ef28a908537e4b3866cf594eaf3b79deb8aeb69
+lastFetchedAt: 2026-12-17T21:10:40.126Z
+lastEtag: sha256:b8b7debb8400b4fdde16ac6ad02677186d10571e29b2f19ef02e2b7725442275
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -22964,3 +22964,29 @@ lastSeenIds:
   - amazon-eks-auto-mode-now-supports-custom-6afc8b73
   - amazon-aurora-dsql-now-supports-multi-re-7058a6e5
   - aws-marketplace-launches-buyer-eligibili-b453bace
+  - amazon-connect-customer-now-provides-vis-4df3d131
+  - amazon-evs-now-supports-i7ie-metal-24xl-5fb30d37
+  - amazon-mwaa-provisioned-environments-now-737dff21
+  - aws-announces-payment-threshold-to-help-3e4dfece
+  - aws-user-experience-customization-is-now-17c0e325
+  - amazon-workspaces-applications-adds-stor-e3d1dfe9
+  - amazon-rds-for-db2-now-supports-cloudwat-d367aa26
+  - amazon-polly-adds-6-new-languages-and-el-74ba3369
+  - amazon-connect-customer-now-supports-per-31c4e730
+  - aws-lambda-now-supports-layers-with-tag-15c2a7f1
+  - aws-deadline-cloud-now-supports-comfyui-ee582268
+  - aws-marketplace-sellers-can-now-set-a-cu-995a830f
+  - amazon-ses-now-helps-identify-auto-repli-20dcf1b1
+  - aws-partner-central-now-supports-aws-mar-be101229
+  - aws-waf-now-detects-agentic-offensive-fr-fc91d5ce
+  - aws-identity-and-access-management-launc-3de8146d
+  - amazon-ec2-high-memory-u7i-instances-now-3aede380
+  - amazon-aurora-dsql-now-supports-savepoin-dff03bed
+  - amazon-fsx-for-openzfs-now-supports-up-t-d520cbf8
+  - amazon-workspaces-applications-introduce-2de4b863
+  - aws-clean-rooms-supports-larger-worker-t-a1f2ab8b
+  - amazon-elasticache-now-supports-valkey-9-1060cb16
+  - amazon-rds-simplifies-encryption-changes-1341f4cc
+  - amazon-ecs-managed-instances-now-support-34f355df
+  - amazon-cloudwatch-logs-subscription-filt-a9107a25
+  - amazon-emr-on-ec2-is-now-available-in-mi-94218a04
