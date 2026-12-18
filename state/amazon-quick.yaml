@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-17T21:10:40.126Z
-lastEtag: sha256:b8b7debb8400b4fdde16ac6ad02677186d10571e29b2f19ef02e2b7725442275
+lastFetchedAt: 2026-12-18T21:10:31.882Z
+lastEtag: sha256:e6f57325cf03101ab68295c1b1a802726598aea99e7654f338d0abf74e321c9f
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -22990,3 +22990,22 @@ lastSeenIds:
   - amazon-ecs-managed-instances-now-support-34f355df
   - amazon-cloudwatch-logs-subscription-filt-a9107a25
   - amazon-emr-on-ec2-is-now-available-in-mi-94218a04
+  - amazon-ec2-g7-instances-now-available-in-c9767c63
+  - amazon-ec2-g7-instances-now-available-in-e0dd98c4
+  - aws-lambda-durable-functions-now-support-a0d6c48e
+  - amazon-connect-customer-global-resilienc-ea9b33f0
+  - amazon-ses-now-supports-automatic-domain-39530e73
+  - aws-waf-introduces-granular-ip-category-f24888e3
+  - sagemaker-ai-inference-recommendations-a-3cf89e72
+  - amazon-rds-for-oracle-now-supports-the-d-2c7a8ec6
+  - apache-iceberg-materialized-views-now-bu-1730799c
+  - aws-cloudformation-introduces-stack-alia-15a446d0
+  - amazon-connect-expands-answering-machine-1d2f65cb
+  - amazon-cloudwatch-now-supports-aws-confi-cdd7985b
+  - amazon-s3-server-access-logs-now-support-b790d0ea
+  - announcing-database-cluster-groups-for-a-163eb0c7
+  - amazon-ec2-c9g-c9gd-m9g-and-m9gd-instanc-a42e6e63
+  - amazon-sagemaker-ai-flexible-training-pl-e8456d79
+  - amazon-sagemaker-flexible-training-plans-6cc090d9
+  - amazon-ses-introduces-a-health-page-in-v-a853a31f
+  - amazon-msk-replicator-is-now-available-i-dd6851ff
