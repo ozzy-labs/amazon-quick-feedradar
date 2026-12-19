@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-18T21:10:31.882Z
-lastEtag: sha256:e6f57325cf03101ab68295c1b1a802726598aea99e7654f338d0abf74e321c9f
+lastFetchedAt: 2026-12-19T21:10:32.842Z
+lastEtag: sha256:53afd4c410efea00c49f857fa4ac0ede7b59d8e2ef97087da6c3c2a09ef99784
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -23009,3 +23009,10 @@ lastSeenIds:
   - amazon-sagemaker-flexible-training-plans-6cc090d9
   - amazon-ses-introduces-a-health-page-in-v-a853a31f
   - amazon-msk-replicator-is-now-available-i-dd6851ff
+  - aws-control-tower-aft-1-25-0-adds-aws-eu-27176738
+  - amazon-aurora-dsql-now-supports-three-ac-0d3b070b
+  - amazon-aurora-dsql-now-supports-postgres-f2909970
+  - amazon-rds-for-db2-now-supports-major-ve-82eec992
+  - amazon-vpc-ipam-policies-now-support-net-3990c075
+  - aws-interconnect-last-mile-launches-part-262963f8
+  - amazon-bedrock-adds-claude-opus-5-5-in-r-2782e74c
