@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-20T21:10:46.601Z
-lastEtag: sha256:0a7efc949aa0c44d60cc18a85cd0108cad3eb037d093ea42e7701148e3e32b3e
+lastFetchedAt: 2026-12-21T21:10:50.505Z
+lastEtag: sha256:95e85b5a487b55c99cd3b7c1efe573062e0dc7650f41525b7da1d3d1bc3c54a0
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -23016,3 +23016,12 @@ lastSeenIds:
   - amazon-vpc-ipam-policies-now-support-net-3990c075
   - aws-interconnect-last-mile-launches-part-262963f8
   - amazon-bedrock-adds-claude-opus-5-5-in-r-2782e74c
+  - claude-sonnet-5-6-and-claude-opus-5-6-ar-f15f6013
+  - openai-voyager-program-is-now-available-5ac120c1
+  - amazon-connect-customer-simplifies-cases-111a0631
+  - claude-sonnet-5-6-and-claude-opus-5-6-ar-7c56c5d5
+  - aws-storage-gateway-now-supports-ldaps-f-4388248d
+  - amazon-sqs-now-supports-up-to-100-messag-2ddec86a
+  - amazon-workspaces-applications-adds-aws-bc96b6b0
+  - aws-payment-cryptography-now-available-i-048ff38e
+  - aws-iam-identity-center-now-supports-dis-19599ce8
