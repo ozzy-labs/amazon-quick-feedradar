@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-21T21:10:50.505Z
-lastEtag: sha256:95e85b5a487b55c99cd3b7c1efe573062e0dc7650f41525b7da1d3d1bc3c54a0
+lastFetchedAt: 2026-12-22T21:10:37.260Z
+lastEtag: sha256:8a7f732a8e130af7f8885aa056293c514e84584ab979dd63f84a276792758cce
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -23025,3 +23025,14 @@ lastSeenIds:
   - amazon-workspaces-applications-adds-aws-bc96b6b0
   - aws-payment-cryptography-now-available-i-048ff38e
   - aws-iam-identity-center-now-supports-dis-19599ce8
+  - amazon-s3-files-is-now-available-in-the-76cdd026
+  - amazon-rds-for-postgresql-announces-exte-919a616c
+  - amazon-rds-custom-now-supports-the-lates-53a463db
+  - aws-organizations-now-protects-primary-e-391f04d5
+  - amazon-vpc-now-supports-custom-rule-limi-d09b402d
+  - aws-deadline-cloud-now-includes-idle-wor-3ba70582
+  - amazon-connect-customer-adds-50-new-voic-75075a37
+  - amazon-connect-customer-profiles-now-sup-07dd74e9
+  - amazon-connect-customer-now-supports-fou-ebc61cbe
+  - daybreak-red-gpt-6-2-cyber-from-openai-i-e2219918
+  - amazon-workspaces-personal-now-supports-ece94b27
