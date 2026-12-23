@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-22T21:10:37.260Z
-lastEtag: sha256:8a7f732a8e130af7f8885aa056293c514e84584ab979dd63f84a276792758cce
+lastFetchedAt: 2026-12-23T21:11:11.444Z
+lastEtag: sha256:6eaf9b9a43f7cf292a4325ae73ddbc7827b628be20e0498ab5612f2a1d5f302d
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -23036,3 +23036,18 @@ lastSeenIds:
   - amazon-connect-customer-now-supports-fou-ebc61cbe
   - daybreak-red-gpt-6-2-cyber-from-openai-i-e2219918
   - amazon-workspaces-personal-now-supports-ece94b27
+  - new-aws-experience-now-places-builders-i-0adda391
+  - amazon-aurora-now-supports-postgresql-18-be2f1a26
+  - amazon-ec2-m9g-instances-are-now-availab-efd07809
+  - amazon-ec2-c9g-instances-are-now-availab-02ba6b9f
+  - aws-systems-manager-quick-setup-is-now-a-ca891567
+  - aws-account-management-now-supports-self-759a3ea8
+  - amazon-s3-tables-now-support-writing-row-50af9f2f
+  - amazon-cognito-now-supports-shared-manag-786d90b4
+  - amazon-ec2-c9gd-instances-are-now-availa-5deb16db
+  - amazon-ec2-m8gd-instances-are-now-availa-bc527e8c
+  - amazon-ec2-m9gd-instances-are-now-availa-42bc2899
+  - amazon-ec2-c8id-instances-now-available-4bdcb36e
+  - amazon-ec2-c8gd-instances-now-available-70526f26
+  - amazon-ses-now-supports-hybrid-post-quan-eaa1f63f
+  - aws-network-security-manager-is-now-avai-580f53e5
