@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-23T21:11:11.444Z
-lastEtag: sha256:6eaf9b9a43f7cf292a4325ae73ddbc7827b628be20e0498ab5612f2a1d5f302d
+lastFetchedAt: 2026-12-24T21:10:49.396Z
+lastEtag: sha256:339bd6b131b48376422fdab44720d0d26a3b2d9c931eb7826ea26e6ab4f8f6fd
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -23051,3 +23051,9 @@ lastSeenIds:
   - amazon-ec2-c8gd-instances-now-available-70526f26
   - amazon-ses-now-supports-hybrid-post-quan-eaa1f63f
   - aws-network-security-manager-is-now-avai-580f53e5
+  - amazon-ec2-m8a-instances-now-available-i-720cc8d3
+  - amazon-ecs-service-connect-now-supports-def62f5a
+  - upgrade-bring-your-own-license-byol-work-c6ee7667
+  - claude-fable-5-2-and-mythos-5-2-now-avai-1857a132
+  - aws-continuum-for-penetration-testing-no-c8ad5499
+  - amazon-connect-customer-now-supports-voi-d34089dc
