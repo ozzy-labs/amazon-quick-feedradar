@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-24T21:10:49.396Z
-lastEtag: sha256:339bd6b131b48376422fdab44720d0d26a3b2d9c931eb7826ea26e6ab4f8f6fd
+lastFetchedAt: 2026-12-25T21:10:40.486Z
+lastEtag: sha256:b4239f764ffd1e729f3f19b184e077c246fe2e537815dbeab8e02b12b5cbda2e
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -23057,3 +23057,4 @@ lastSeenIds:
   - claude-fable-5-2-and-mythos-5-2-now-avai-1857a132
   - aws-continuum-for-penetration-testing-no-c8ad5499
   - amazon-connect-customer-now-supports-voi-d34089dc
+  - amazon-rds-now-supports-the-latest-cumul-d29f8ee0
