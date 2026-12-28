@@ -1,0 +1,49 @@
+id: aws-quick-brings-flows-automation-resear-4a64d94c
+sourceId: amazon-quick
+title: AWS Quick brings Flows automation, research, upgraded agents, and a new
+  web experience to AWS GovCloud (US-West)
+url: https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/
+publishedAt: 2026-12-28T15:00:00.000Z
+fetchedAt: 2026-12-28T21:11:06.083Z
+summary: |-
+  <p>AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards, chat agents, and data Q&amp;A that Quick customers in AWS GovCloud (US-West) already use.</p>
+  <p>With Flows, you describe a process in chat and Quick builds an automation you can run on demand or on a schedule. Research turns a single question into an in-depth report with citations drawn from many sources. Chat agents can now work together on complex tasks, apply skills that teach Quick how your team handles a specific task, and keep working after you close your browser. Chat modes let you balance speed and depth for each request, using models available through Amazon Bedrock, and BI teams can now generate analyses and edit dashboards by asking in plain language. With Microsoft 365 GCC High connectivity (Microsoft's environment for US government data), teams can bring their Outlook, Word, OneDrive, and SharePoint content into this work, moving from a question to research, analysis, and a repeatable automation without leaving Quick.</p>
+  <p>&nbsp;</p>
+  <p>AWS GovCloud (US) Regions are AWS Regions operated by U.S. citizens on U.S. soil, purpose-built to host sensitive data and regulated workloads. Data and model inference for Quick stay within the AWS GovCloud (US-West) Region.</p>
+  <p>&nbsp;</p>
+  <p>To get started, sign in to AWS Quick on the web. To learn more, see the&nbsp;<a href="https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-aqs.html">Amazon Quick in AWS GovCloud (US)</a>&nbsp;User Guide, <a href="https://docs.aws.amazon.com/quick/latest/userguide/using-amazon-quick-flows.html">Flows</a> and <a href="https://docs.aws.amazon.com/quick/latest/userguide/skills-desktop.html">skills</a> in the <a href="https://docs.aws.amazon.com/quick/latest/userguide/">AWS Quick User Guide</a>, and the <a href="https://aws.amazon.com/quick/">AWS Quick product page</a>.&nbsp;</p>
+raw:
+  id: whats-new-v2#3fd028a6-9afc-4ed9-9fdd-268cb5b1fcb2
+  locale: en_US
+  directoryId: whats-new-v2
+  name: 3fd028a6-9afc-4ed9-9fdd-268cb5b1fcb2
+  dateCreated: 2026-12-28T16:28:37+0000
+  dateUpdated: 2026-12-28T16:28:38+0000
+  additionalFields:
+    nofollow: "0"
+    noindex: "0"
+    nosnippet: "0"
+    postBody: |
+      <p>AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards, chat agents, and data Q&amp;A that Quick customers in AWS GovCloud (US-West) already use.</p>
+      <p>With Flows, you describe a process in chat and Quick builds an automation you can run on demand or on a schedule. Research turns a single question into an in-depth report with citations drawn from many sources. Chat agents can now work together on complex tasks, apply skills that teach Quick how your team handles a specific task, and keep working after you close your browser. Chat modes let you balance speed and depth for each request, using models available through Amazon Bedrock, and BI teams can now generate analyses and edit dashboards by asking in plain language. With Microsoft 365 GCC High connectivity (Microsoft's environment for US government data), teams can bring their Outlook, Word, OneDrive, and SharePoint content into this work, moving from a question to research, analysis, and a repeatable automation without leaving Quick.</p>
+      <p>&nbsp;</p>
+      <p>AWS GovCloud (US) Regions are AWS Regions operated by U.S. citizens on U.S. soil, purpose-built to host sensitive data and regulated workloads. Data and model inference for Quick stay within the AWS GovCloud (US-West) Region.</p>
+      <p>&nbsp;</p>
+      <p>To get started, sign in to AWS Quick on the web. To learn more, see the&nbsp;<a href="https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-aqs.html">Amazon Quick in AWS GovCloud (US)</a>&nbsp;User Guide, <a href="https://docs.aws.amazon.com/quick/latest/userguide/using-amazon-quick-flows.html">Flows</a> and <a href="https://docs.aws.amazon.com/quick/latest/userguide/skills-desktop.html">skills</a> in the <a href="https://docs.aws.amazon.com/quick/latest/userguide/">AWS Quick User Guide</a>, and the <a href="https://aws.amazon.com/quick/">AWS Quick product page</a>.&nbsp;</p>
+    headlineUrl: /about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/
+    postDateTime: 2026-12-28T15:00:00Z
+    headline: AWS Quick brings Flows automation, research, upgraded agents, and a
+      new web experience to AWS GovCloud (US-West)
+matchedKeywords:
+  - Amazon Quick
+matchedFields:
+  - summary
+status: triaged_unsure
+injectionFlags: []
+triage:
+  decision: unsure
+  confidence: 0
+  reason: agent CLI failure
+  agent: gemini-cli
+  triagedAt: 2026-12-28T21:11:17.200Z
+  feedback: []

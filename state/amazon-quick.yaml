@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-26T21:10:22.790Z
-lastEtag: sha256:0418bde2428ab6ae5111171cefd59d301b6a9387dec6e9ce56df1e32d04fb4f0
+lastFetchedAt: 2026-12-28T21:11:06.083Z
+lastEtag: sha256:39b67ba07e5e94546ea5e9163c19148d88b2dfd105dc9d45c03f21b36bc8b900
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -23058,3 +23058,5 @@ lastSeenIds:
   - aws-continuum-for-penetration-testing-no-c8ad5499
   - amazon-connect-customer-now-supports-voi-d34089dc
   - amazon-rds-now-supports-the-latest-cumul-d29f8ee0
+  - aws-quick-brings-flows-automation-resear-4a64d94c
+  - aws-iot-core-now-supports-p-384-server-c-e9283584
