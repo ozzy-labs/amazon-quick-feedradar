@@ -1,6 +1,6 @@
 sourceId: amazon-quick
-lastFetchedAt: 2026-12-31T21:10:47.592Z
-lastEtag: sha256:6ff581a797a593616fe3969e887d6aaf4e2f2b7969d9657f43c875e684b9697e
+lastFetchedAt: 2027-01-01T21:10:41.258Z
+lastEtag: sha256:4dd7e7d5c9d5518274db4775161127169786e2fc33afc9c85c351c89edb75622
 lastSeenIds:
   - amazon-quick-suite-now-supports-memory-f-6125dd60
   - amazon-quick-suite-browser-extension-now-6d996bb5
@@ -23065,3 +23065,4 @@ lastSeenIds:
   - amazon-rds-blue-green-deployments-now-su-b4563b08
   - amazon-workspaces-now-supports-identity-2117328c
   - amazon-connect-customer-now-supports-pro-d44817c7
+  - kimi-k3-2-flash-now-available-on-amazon-63d2b51d
